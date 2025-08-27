@@ -21,5 +21,4 @@ from django.contrib.auth.views import LogoutView
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include('diabetesdiseaseapp.urls')),
-    path('logout/', LogoutView.as_view(next_page='index'), name='logout'),
 ]

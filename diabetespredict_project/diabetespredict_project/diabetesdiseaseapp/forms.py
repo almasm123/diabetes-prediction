@@ -90,7 +90,7 @@ class DiabetesForm(forms.ModelForm):
 
     class Meta:
         model = DiabetesRecord
-        exclude = ['user', 'result', 'created_at', 'prediction_result']
+        exclude = ['user', 'created_at', 'prediction_result']
 
 class GlucoseReadingForm(forms.ModelForm):
     class Meta:
